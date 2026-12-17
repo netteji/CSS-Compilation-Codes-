@@ -1,0 +1,15 @@
+body {
+    font-family: system-ui;
+    padding: 2rem;
+}
+.item {
+    padding: 1rem;
+    border: 1px solid #888;
+    background: #eef2ff;
+    color: #222;
+}
+.item {
+    font-size: clamp(1rem,3vw,2rem);
+    letter-spacing: .05em;
+    line-height: 1.5;
+}

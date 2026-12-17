@@ -1,0 +1,15 @@
+body {
+    font-family: system-ui;
+    padding: 2rem;
+}
+.item {
+    padding: 1rem;
+    border: 1px solid #888;
+    background: #eef2ff;
+    color: #222;
+}
+.demo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(120px,1fr));
+    gap: 1rem;
+}

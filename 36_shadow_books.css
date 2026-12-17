@@ -1,0 +1,14 @@
+body {
+    font-family: system-ui;
+    padding: 2rem;
+}
+.item {
+    padding: 1rem;
+    border: 1px solid #888;
+    background: #eef2ff;
+    color: #222;
+}
+.item {
+    box-shadow: 0 5px 15px #0002;
+    border-radius: 12px;
+}

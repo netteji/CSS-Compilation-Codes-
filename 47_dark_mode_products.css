@@ -1,0 +1,19 @@
+body {
+    font-family: system-ui;
+    padding: 2rem;
+}
+.item {
+    padding: 1rem;
+    border: 1px solid #888;
+    background: #eef2ff;
+    color: #222;
+}
+@media (prefers-color-scheme:dark) {
+    body {
+        background: #222;
+        color: #fff;
+    }
+    .item {
+        background: #444;
+    }
+}

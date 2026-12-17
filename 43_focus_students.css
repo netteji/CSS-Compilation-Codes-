@@ -1,0 +1,14 @@
+body {
+    font-family: system-ui;
+    padding: 2rem;
+}
+.item {
+    padding: 1rem;
+    border: 1px solid #888;
+    background: #eef2ff;
+    color: #222;
+}
+.item:focus-visible {
+    outline: 3px solid royalblue;
+    outline-offset: 4px;
+}

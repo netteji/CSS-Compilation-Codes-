@@ -1,0 +1,16 @@
+body {
+    font-family: system-ui;
+    padding: 2rem;
+}
+.item {
+    padding: 1rem;
+    border: 1px solid #888;
+    background: #eef2ff;
+    color: #222;
+}
+.item {
+    transition: transform .2s;
+}
+.item:hover {
+    transform: translateY(-5px);
+}
